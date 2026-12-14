@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home2/hg522459/public_html/
+    - /bin/cp -R index.html favicon.ico favicon.png apple-touch-icon.png img $DEPLOYPATH
